@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="card text-center">
+        <div class="card-header d-flex h1">Payment form example</div>
+        <div class="card-body">
+            <p class="alert bg-danger-subtle d-flex text-danger-emphasis border-danger-subtle">Some fields are missing.</p>
+            <main class="card-form">
+
+                <form class="datos d-flex justify-content-start row p-2">
+                    <div class="col-5 text-start">
+                        <label for="card" class="form-label">Card #</label>
+                        <input class="form-control" type="number" id="card" name="card"
+                            placeholder="XXXXXXXXXXXXXXXX" />
+                    </div>
+
+                    <div class="col-3 text-start">
+                        <label for="cvc" class="form-label">CVC #</label>
+                        <input class="form-control" type=”number” id="cvv" name="cvv" placeholder="0000" />
+                    </div>
+
+                    <div class="col-4 text-start">
+                        <label for="amount" class="form-label">Amount</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-body border-0 fw-bold my-0">$</span>
+                            <input class="form-control" type=”number” id="amount" name="amount" value="">
+                        </div>
+                    </div>
+                </form>
+
+
+                <form class="personal d-flex justify-content-start row p-2">
+                    <div class="col-6 text-start">
+                        <label for="name" class="form-label">First Name</label>
+                        <input class="form-control" type="text">
+                    </div>
+                    <div class="col-6 text-start">
+                        <label for="lastname" class="form-label">Last Name</label>
+                        <input class="form-control" type="text">
+                    </div>
+                </form>
+
+                <form class="location d-flex justify-content-start row p-2">
+                    <div class="col-6 text-start">
+                        <label for="city" class="form-label">City</label>
+                        <input class="form-control" type="text">
+                    </div>
+                    <div class="col-3 text-start">
+                        <label for="state" class="form-label">State</label>
+                        <select class="form-select" name="state">
+                            <option value="s">Pick a state</option>
+                            <option value="barcelona">Barcelona</option>
+                            <option value="Madrid">Madrid</option>
+                            <option value="valencia">Valencia</option>
+                        </select>
+                    </div>
+                    <div class="col-3 text-start">
+                        <label for="postalcode" class="form-label">Postal Code</label>
+                        <input class="mx-2 form-control" type="text">
+                    </div>
+                </form>
+
+                <form class="buttons location d-flex justify-content-start row p-2">
+                    <div class="col-6 text-start">
+                    <label for="weaccept" class="form-label">We accept</label>
+                    <div class="iconspay bg-secondary w-50 rounded-1">
+
+                    <input class="form-check-input" type="radio" name="master" value="red" />
+                    <i class="fa-brands fa-cc-mastercard text-light"></i>
+
+                    <input class="form-check-input" type="radio" name="visa" value="red" />
+                    <i class="fa-brands fa-cc-visa text-light"></i>
+
+                    <input class="form-check-input" type="radio" name="diner" value="red" />
+                    <i class="fa-brands fa-cc-diners-club text-light"></i>
+
+                    <input class="form-check-input" type="radio" name="amex" value="red" />
+                    <i class="fa-brands fa-cc-amex text-light"></i>
+                    </div>
+
+                    </div>
+                    <div class="col-6 text-start">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" name="message" id="message"></textarea>
+                    <p class="text-secondary">Add any notes here.</p>
+                    </div>
+                </form>
+
+
+
+            </main>
+        </div>
+        <footer class="card-footer text-body-secondary d-flex justify-content-end">
+            <a href="#" class="btn btn-secondary">Cancel</a>
+            <input class="btn btn-primary mx-1" type="submit" value="Send" />
+        </footer>
+    </header>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
